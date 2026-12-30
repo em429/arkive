@@ -6,8 +6,8 @@ options:
   cache: false
   ci: false
   compose: false
-  fullstaq: false
-  jemalloc: false
+  fullstaq: true
+  jemalloc: true
   label:
     fly_launch_runtime: rails
   mysql: false
@@ -20,7 +20,7 @@ options:
   redis: false
   root: false
   sqlite3: false
-  swap:
+  swap: swap
   yjit: false
   packages: {}
   envs: {}
